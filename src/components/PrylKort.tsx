@@ -7,13 +7,13 @@
 //   - <p className={styles.pris}> med formatPris(pryl.prisPerDag) och texten " per dag"
 //   - <StatusBadge ledig={pryl.ledig} />
 //   - <Button disabled={!pryl.ledig}>Låna</Button>
-import type { Pryl } from "../types.ts";
+import type { Pryl } from '../types.ts'
 
 type PrylKortProps = {
-  pryl: Pryl;
-};
+  pryl: Pryl
+}
 
 export default function PrylKort({ pryl }: PrylKortProps) {
-  void pryl;
-  return <div>PrylKort kommer här</div>;
+  void pryl
+  return <div>PrylKort kommer här</div>
 }

@@ -3,19 +3,27 @@
 //   - className: `${styles.knapp} ${styles[variant]}`
 //   - disabled ska styras av prop:en disabled
 //   - variant har standardvärdet "primar" (redan satt nedan)
-import type { ReactNode } from "react";
-import styles from "./Button.module.css";
+import type { ReactNode } from 'react'
+import styles from './Button.module.css'
 
 type ButtonProps = {
-  children: ReactNode;
-  variant?: "primar" | "sekundar";
-  disabled?: boolean;
-};
+  children: ReactNode
+  variant?: 'primar' | 'sekundar'
+  disabled?: boolean
+}
 
-export default function Button({ children, variant = "primar", disabled = false }: ButtonProps) {
-  void styles;
-  void children;
-  void variant;
-  void disabled;
-  return <div>Button kommer här</div>;
+export default function Button({
+  children,
+  variant = 'primar',
+  disabled = false
+}: ButtonProps) {
+  return (
+    <button
+      type="button"
+      className={`${styles.knapp} ${styles[variant]}`}
+      disabled={disabled}
+    >
+      {children}
+    </button>
+  )
 }
