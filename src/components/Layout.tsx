@@ -1,12 +1,19 @@
 // Steg 6 · Layout = sidans ram.
 // UPPGIFT: Returnera ett fragment med <Header />, <main id="start"> som innehåller children, och <Footer />.
-import type { ReactNode } from "react";
+import type { ReactNode } from 'react'
+import Header from './Header.tsx'
+import Footer from './Footer.tsx'
 
 type LayoutProps = {
-  children: ReactNode;
-};
+  children: ReactNode
+}
 
 export default function Layout({ children }: LayoutProps) {
-  void children;
-  return <div>Layout kommer här</div>;
+  return (
+    <>
+      <Header />
+      <main id="start">{children}</main>
+      <Footer />
+    </>
+  )
 }
