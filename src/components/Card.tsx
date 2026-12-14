@@ -2,17 +2,19 @@
 // UPPGIFT: Rendera <section className={styles.card}>.
 //   - Om rubrik finns: visa en <h2> med rubriken
 //   - Visa sedan children
-import type { ReactNode } from "react";
-import styles from "./Card.module.css";
+import type { ReactNode } from 'react'
+import styles from './Card.module.css'
 
 type CardProps = {
-  rubrik?: string;
-  children: ReactNode;
-};
+  rubrik?: string
+  children: ReactNode
+}
 
 export default function Card({ rubrik, children }: CardProps) {
-  void styles;
-  void rubrik;
-  void children;
-  return <div>Card kommer här</div>;
+  return (
+    <section className={styles.card}>
+      {rubrik && <h2>{rubrik}</h2>}
+      {children}
+    </section>
+  )
 }
